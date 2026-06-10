@@ -32,7 +32,7 @@ function Owner() {
             </p>
 
             <a
-              href="https://www.instagram.com/iamrehan_x99?igsh=MXQxdzFrZTRqODFreg=="
+              href="https://www.instagram.com/cutsbyrehan.s?igsh=MTc1cTY5bGx1MjJwMw=="
               target="_blank"
               rel="noreferrer"
               className="inline-flex items-center gap-3 mt-8 bg-gradient-to-r from-yellow-500 to-yellow-600 text-black px-6 py-3 rounded-xl font-semibold"

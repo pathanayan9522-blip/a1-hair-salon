@@ -17,7 +17,7 @@ function Footer() {
         {/* Owner Instagram */}
         <div className="mt-6">
           <a
-            href="https://instagram.com/OWNER_INSTAGRAM"
+            href="https://www.instagram.com/cutsbyrehan.s?igsh=MTc1cTY5bGx1MjJwMw=="
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-2 text-white hover:text-yellow-500"
